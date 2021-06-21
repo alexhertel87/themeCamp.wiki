@@ -17,6 +17,7 @@
 
 ## Camps
 * All users can view a specific camp's home page
+* A logged-in user will be able to book a reservation from that camp's page
 * A logged-in user can leave a review on the camp's page
 
 ## Reviews
