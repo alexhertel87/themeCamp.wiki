@@ -1,6 +1,6 @@
 # **Database Schema**
 
-![Database Schema Diagram](https://github.com/alexhertel87/themeCamp/blob/202c16beb74a9bce67c3232b067afbadf3a4024e/themeCamp.png)
+![Database Schema Diagram](https://github.com/alexhertel87/themeCamp/blob/d9262b31c8fe35ac32f48b428663458ccd21af1e/themeCamp.png)
 
 ## `users`
 |  column name   | data type | details                   |
