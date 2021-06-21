@@ -28,6 +28,6 @@
 > - Logged in users can book their reservation to visit a camp
 > - Logged in users can edit their reservation (day/time) up to 12 hours before reservation day & time
 
-## Bonus Features
+## ** Bonus Features **
 > * Burning Man's map using Google Maps API with pins dropped at each camp location that will link it to that camp's home page
 > * AWS connection for 3rd-party image hosting
